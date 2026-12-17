@@ -3,7 +3,7 @@
 # (1.27-alpine -> 1.28-alpine) y Portainer redespliega solo.
 services:
   gitops-web:
-    image: nginx:1.28-alpine
+    image: nginx:1.27-alpine
     container_name: gitops-web
     restart: unless-stopped
     ports:
