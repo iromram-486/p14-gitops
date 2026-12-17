@@ -1,0 +1,13 @@
+# Ejercicio 6: stack GitOps. Repositorio p14-gitops.
+# Para la prueba, cambia la versión de la imagen en un commit
+# (1.27-alpine -> 1.28-alpine) y Portainer redespliega solo.
+services:
+  gitops-web:
+    image: nginx:1.27-alpine
+    container_name: gitops-web
+    restart: unless-stopped
+    ports:
+      - "8090:80"
+    labels:
+      curso: asir
+      practica: p14-ej6
